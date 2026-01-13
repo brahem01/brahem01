@@ -2,13 +2,9 @@
 <h1 align="center">Hi 👋, I'm brahem</h1>
 <h3 align="center">in the way to recode my life</h3>
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmtxbTlrOWhta2tjczBwbHM4YTJoemp5ejA4OGluMmg2ZmJtMzBrbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUA7bdpLxQhsSQdyog/giphy.gif">
-- 🔭 I’m currently working on [z10](https://github.com/brahem01/piscine-go)
-
-- 🌱 I’m currently learning **golang**
-
-- 💬 Ask me about **Algorithms and dataStructures**
-
-- 📫 How to reach me **moroccobrahem@gmail.com**
+🚀 Fullstack Developer | Passionate about building modern web apps and efficient backend systems.
+💡 Experienced in JavaScript, Next.js, Go, and Rust and Java.
+🌍 Open to collaboration on innovative projects and continuous learning.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
