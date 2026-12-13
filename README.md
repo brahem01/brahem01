@@ -57,11 +57,11 @@ the earlier, darker room is [forum](https://github.com/brahem01/forum).
 
 instagram → [hr__brahem](https://instagram.com/hr__brahem)
 
-mail → EDIT_YOUR_EMAIL
+mail → moroccobrahem@gmail.com
 
-right now → EDIT_WHAT_YOU_ARE_DOING
+right now → searching for meaningful problems to solve
 
-open to → EDIT_COLLAB_OR_JOB
+open to → collaboration
 
 </details>
 
