@@ -1,87 +1,89 @@
-<!--
-HOW TO USE
-1. Put this file in the repo named exactly like your username: brahem01/brahem01
-2. Replace every YOUR_* value
-3. Delete any social icon, skill, or project you do not want
-4. Commit README.md on the default branch
--->
-
 <div align="center">
 
-<!-- Optional banner. Replace the URL, or delete this line. -->
-<img src="YOUR_BANNER_IMAGE_URL" alt="banner" width="100%"/>
+```
+  ██████╗ ██████╗  █████╗ ██╗  ██╗███████╗███╗   ███╗
+  ██╔══██╗██╔══██╗██╔══██╗██║  ██║██╔════╝████╗ ████║
+  ██████╔╝██████╔╝███████║███████║█████╗  ██╔████╔██║
+  ██╔══██╗██╔══██╗██╔══██║██╔══██║██╔══╝  ██║╚██╔╝██║
+  ██████╔╝██║  ██║██║  ██║██║  ██║███████╗██║ ╚═╝ ██║
+  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝
+```
 
-# Hi, I'm YOUR_NAME
+**brahem** · fullstack · systems
 
-### YOUR_TAGLINE
+*in the way to recode my life*
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=YOUR_ROLE_1;YOUR_ROLE_2;YOUR_ROLE_3" alt="typing" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-YOUR_LINKEDIN_HANDLE-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-[![X](https://img.shields.io/badge/X-YOUR_X_HANDLE-000000?style=flat&logo=x&logoColor=white)](https://x.com/YOUR_X_HANDLE)
-[![Email](https://img.shields.io/badge/Email-YOUR_EMAIL-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-YOUR_SITE-111111?style=flat&logo=googlechrome&logoColor=white)](https://YOUR_WEBSITE)
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=7EE787&center=true&vCenter=true&width=680&lines=booting+profile...;loading+Rust;loading+Go;loading+JavaScript;status%3A+still+compiling" alt="boot" />
 
 </div>
 
-## About
-
-YOUR_SHORT_BIO. One or two sentences about what you build and what you care about.
-
-- Based in **YOUR_CITY, YOUR_COUNTRY**
-- Working on **YOUR_CURRENT_FOCUS**
-- Learning **YOUR_CURRENT_LEARNING**
-- Open to **YOUR_AVAILABILITY** (for example: internships, freelance, full-time)
-
-## Tech
-
-<!-- Delete the icons you do not use. Add more from https://devicon.dev -->
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="36" height="36" alt="Rust" title="Rust"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="36" height="36" alt="Go" title="Go"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" height="36" alt="React" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="36" height="36" alt="C" title="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" title="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt="Git" title="Git"/>
-</p>
-
-## Featured projects
-
-<!-- Repeat this block for each project. Keep 3 to 6. -->
-
-| Project | What it is |
-| --- | --- |
-| [YOUR_PROJECT_1](https://github.com/YOUR_GITHUB_USERNAME/YOUR_PROJECT_1) | YOUR_PROJECT_1_DESCRIPTION |
-| [YOUR_PROJECT_2](https://github.com/YOUR_GITHUB_USERNAME/YOUR_PROJECT_2) | YOUR_PROJECT_2_DESCRIPTION |
-| [YOUR_PROJECT_3](https://github.com/YOUR_GITHUB_USERNAME/YOUR_PROJECT_3) | YOUR_PROJECT_3_DESCRIPTION |
-
-## GitHub
-
-<!-- YOUR_GITHUB_USERNAME is brahem01 -->
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="top languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="streak"/>
-
-</div>
-
-## Contact
+```text
+brahem@life:~$ cat now.txt
+```
 
 | | |
 | --- | --- |
-| Email | [YOUR_EMAIL](mailto:YOUR_EMAIL) |
-| LinkedIn | [YOUR_LINKEDIN_HANDLE](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE) |
-| Website | [YOUR_WEBSITE](https://YOUR_WEBSITE) |
-| Location | YOUR_CITY, YOUR_COUNTRY |
+| **building** | web apps, shells, and low-level games |
+| **learning** | Rust, Go, and whatever breaks next |
+| **looking for** | EDIT_WHAT_YOU_WANT (collabs, internship, full-time) |
+| **fuel** | recoding my life, one commit at a time |
+
+## quest log
+
+| status | quest | loot |
+| --- | --- | --- |
+| `main` | [**corewar**](https://github.com/brahem01/corewar) | programs that fight to the death inside shared memory |
+| `side` | [**forum**](https://github.com/brahem01/forum) | a forum, written in JavaScript |
+| `side` | [**forest-prediction**](https://github.com/brahem01/forest-prediction) | a notebook that tries to predict a forest |
+| `side` | [**random-go-projects**](https://github.com/brahem01/random-go-projects) | small Go experiments, no filter |
+| `archive` | [**piscine-go**](https://github.com/brahem01/piscine-go) | the Go pool, survived |
+
+## inventory
+
+**languages**
+
+![Rust](https://img.shields.io/badge/Rust-000?style=flat&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+
+**craft**
+
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## save file
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=brahem01&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" height="165" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brahem01&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="165" alt="langs" />
+
+<img src="https://streak-stats.demolab.com?user=brahem01&theme=github-dark&hide_border=true" alt="streak" />
+
+</div>
+
+## signal
+
+```text
+brahem@life:~$ ./contact --open
+```
+
+| channel | address |
+| --- | --- |
+| mail | [EDIT_YOUR_EMAIL](mailto:EDIT_YOUR_EMAIL) |
+| linkedin | [EDIT_LINKEDIN](https://linkedin.com/in/EDIT_LINKEDIN) |
+| instagram | [hr__brahem](https://instagram.com/hr__brahem) |
+| site | [EDIT_YOUR_WEBSITE](https://EDIT_YOUR_WEBSITE) |
+
+<div align="center">
+
+<sub>last respawn: 2023 · patch notes on request</sub>
+
+</div>
