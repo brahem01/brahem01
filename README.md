@@ -55,7 +55,7 @@ the earlier, darker room is [forum](https://github.com/brahem01/forum).
 <details>
 <summary><b>knock</b></summary>
 
-instagram → [hr__brahem](https://instagram.com/hr__brahem)
+linkedin → [brahem](https://www.linkedin.com/in/ibrahim-el-harraq-802169242/)
 
 mail → moroccobrahem@gmail.com
 
