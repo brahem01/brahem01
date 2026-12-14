@@ -6,7 +6,7 @@
 
 i build places. then i decide who gets to survive in them.
 
-`[C]` `[Go]` `[TypeScript]` `Next.js` `SQLite` `Docker` `Linux & shell`
+`[C]` `[Go]` `[TypeScript]` `Rust` `Docker` `Linux & shell`
 
 <sub>🟢 open to work · open to collaboration · [LinkedIn](https://www.linkedin.com/in/ibrahim-el-harraq-802169242/) · [email](mailto:moroccobrahem@gmail.com)</sub>
 
@@ -43,8 +43,9 @@ followers, groups, live chat and notifications. built with my team at zone01 ouj
 
 ### currently
 
-searching for meaningful problems to solve: **[backend / systems / infrastructure / security]** work where things have to be correct, not just cute.
-open to **[full-time roles · internships · open-source collaboration]**.
+searching for meaningful problems to solve: **backend / systems / infrastructure / security** work where things have to be correct, not just paid.
+
+open to: **full-time roles · internships · open-source collaboration**.
 
 <div align="center">
 
