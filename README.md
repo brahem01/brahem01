@@ -41,11 +41,12 @@ documented and usable straight from a cdn. built with my team.
 a place for people to talk. go, next.js, sqlite, websockets and docker:
 followers, groups, live chat and notifications. built with my team at zone01 oujda.
 
-### currently
+## currently
 
-searching for meaningful problems to solve: **backend / systems / infrastructure / security** work where things have to be correct, not just paid.
+searching for the ugliest backend problem you have.
+systems, infra, security. the harder it is to explain, the better.
 
-open to: **full-time roles · internships · open-source collaboration**.
+**open to** · full-time roles · early-stage startups · open-source collaboration
 
 <div align="center">
 
