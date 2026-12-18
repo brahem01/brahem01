@@ -6,7 +6,7 @@
 
 i build places. then i decide who gets to survive in them.
 
-`[C]` `[Go]` `[TypeScript]` `Rust` `Docker` `Linux & shell`
+`C` `Go` `TypeScript` `Rust` `Docker` `Linux & shell`
 
 <sub>🟢 open to work · open to collaboration · [LinkedIn](https://www.linkedin.com/in/ibrahim-el-harraq-802169242/) · [email](mailto:moroccobrahem@gmail.com)</sub>
 
